@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="es" prefix="og: https://ogp.me/ns#">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leo &amp; Inés · Nuestra boda | Demo de AF Digitales</title>
+  <meta name="theme-color" content="#FAF7F2">
+  <meta name="description" content="Descubre la boda de muestra de Leo e Inés, su galería y la confirmación para el 16 de octubre de 2027.">
+  <link rel="canonical" href="https://afdigitales.com/demos/boda/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:site_name" content="AF Digitales">
+  <meta property="og:title" content="Leo &amp; Inés · Nuestra boda | Demo de AF Digitales">
+  <meta property="og:description" content="Descubre la boda de muestra de Leo e Inés, su galería y la confirmación para el 16 de octubre de 2027.">
+  <meta property="og:url" content="https://afdigitales.com/demos/boda/">
+  <meta property="og:image" content="https://afdigitales.com/demos/boda/assets/compartir.jpg">
+  <meta property="og:image:secure_url" content="https://afdigitales.com/demos/boda/assets/compartir.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Pareja de novios bajo un arco de jardín.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Leo &amp; Inés · Nuestra boda | Demo de AF Digitales">
+  <meta name="twitter:description" content="Descubre la boda de muestra de Leo e Inés, su galería y la confirmación para el 16 de octubre de 2027.">
+  <meta name="twitter:image" content="https://afdigitales.com/demos/boda/assets/compartir.jpg">
+  <link rel="stylesheet" href="fuentes/fuentes.css">
+  
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="vista-mensaje.css">
+  <script defer src="vista-mensaje.js"></script>
+</head>
+<body class="locked-scroll">
+
+  <div class="paper-grain-overlay" aria-hidden="true"></div>
+
+  <audio id="bg-music" loop preload="auto">
+    <source src="assets/musica.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="floating-controls" id="floating-controls" aria-hidden="true">
+    <nav class="editorial-quick-nav" aria-label="Navegación de secciones">
+      <a href="#bienvenida" class="nav-link">Bienvenida</a>
+      <a href="#ubicaciones" class="nav-link">Lugar</a>
+      <a href="#itinerario" class="nav-link">Itinerario</a>
+      <a href="#galeria" class="nav-link">Galería</a>
+      <a href="#confirmacion" class="nav-link nav-link-cta">Confirmar</a>
+    </nav>
+
+    <button id="music-toggle" class="music-btn" aria-label="Activar o pausar música: Almas Gemelas - El Trono de México" title="Almas Gemelas — El Trono de México">
+      <span class="music-bars">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </span>
+    </button>
+  </div>
+
+  <section id="envelope-stage" class="envelope-stage" aria-label="Sobre de invitación de boda">
+    
+    <div class="envelope-wing wing-left">
+      <div class="wing-paper-texture"></div>
+      <div class="wing-inner-border"></div>
+      <div class="wing-diagonal-fold"></div>
+      <div class="silk-ribbon ribbon-left"></div>
+    </div>
+
+    <div class="envelope-wing wing-right">
+      <div class="wing-paper-texture"></div>
+      <div class="wing-inner-border"></div>
+      <div class="wing-diagonal-fold"></div>
+      <div class="silk-ribbon ribbon-right"></div>
+    </div>
+
+    <div class="envelope-centerpiece">
+      <div class="envelope-top-caption">
+        <span class="micro-eyebrow">INVITACIÓN DE MUESTRA</span>
+        <p class="envelope-couple-preview">Leonardo &amp; Inés</p>
+      </div>
+
+      <button id="wax-seal-trigger" class="wax-seal-btn" type="button" aria-label="Tocar sello de lacre para abrir la invitación">
+        <span class="seal-pulse-ring"></span>
+        <span class="seal-pulse-ring delay-ring"></span>
+        <div class="wax-seal-outer">
+          <div class="wax-seal-inner">
+            <span class="seal-monogram">L<span>&amp;</span>I</span>
+          </div>
+        </div>
+      </button>
+
+      <div class="envelope-bottom-caption">
+        <p class="seal-instruction">TOCA EL SELLO PARA ABRIR</p>
+        <span class="seal-subdate">16 • OCTUBRE • 2027 — CIUDAD DE MÉXICO</span>
+      </div>
+    </div>
+
+  </section>
+
+  <main id="invitation-content" class="invitation-wrapper">
+
+    <header class="hero-editorial">
+      <div class="hero-bg-media">
+        <img src="assets/portada.jpg" alt="Leo e Inés Portada" class="hero-bg-img">
+        <div class="hero-veil-gradient"></div>
+      </div>
+
+      <div class="hero-frame">
+        <div class="hero-top-meta reveal-on-open">
+          <span class="editorial-eyebrow">NOS CASAMOS</span>
+          <div class="champagne-hairline-short"></div>
+        </div>
+
+        <div class="hero-title-group reveal-on-open">
+          <p class="full-names-eyebrow">LEONARDO VEGA SOLÍS &amp; INÉS LUNA PRADO</p>
+          <h1 class="hero-monumental-title">
+            Leo <span class="script-ampersand">&amp;</span> Inés
+          </h1>
+          <p class="hero-script-subtitle">Nuestra Boda</p>
+        </div>
+
+        <div class="hero-bottom-meta reveal-on-open">
+          <div class="editorial-date-badge">
+            <span class="date-part">SÁBADO</span>
+            <span class="date-num">16 . 10 . 2027</span>
+            <span class="date-part">CIUDAD DE MÉXICO</span>
+          </div>
+          <a href="#reproductor-musical" class="scroll-cue" aria-label="Deslizar hacia abajo">
+            <span class="scroll-cue-text">DESCUBRIR</span>
+            <span class="scroll-cue-line"></span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <section id="reproductor-musical" class="music-player-section bg-ivory">
+      <div class="container-narrow scroll-reveal">
+        
+        <div class="luxury-player-frame">
+          <div class="double-corner dc-top-left" aria-hidden="true"></div>
+          <div class="double-corner dc-top-right" aria-hidden="true"></div>
+          <div class="double-corner dc-bottom-left" aria-hidden="true"></div>
+          <div class="double-corner dc-bottom-right" aria-hidden="true"></div>
+
+          <div class="gold-dust-speckles" aria-hidden="true"></div>
+
+          <div class="player-header-line">
+            <span class="flank-double-line left-flank" aria-hidden="true"></span>
+            <h2 class="player-serif-title">Dale play a nuestra canción</h2>
+            <span class="flank-double-line right-flank" aria-hidden="true"></span>
+          </div>
+
+          <p class="player-song-subtitle">Almas Gemelas — El Trono de México</p>
+
+          <div class="player-progress-container">
+            <div class="player-slider-wrapper">
+              <div class="player-track-bg">
+                <div id="music-progress-fill" class="player-track-fill"></div>
+              </div>
+              <input 
+                type="range" 
+                id="music-seek-slider" 
+                class="player-range-input" 
+                min="0" 
+                max="100" 
+                value="0" 
+                step="0.1" 
+                aria-label="Progreso de la canción"
+              >
+            </div>
+            <div class="player-time-row">
+              <span id="music-current-time">0:00</span>
+              <span id="music-duration">3:45</span>
+            </div>
+          </div>
+
+          <div class="player-controls-row">
+            <button type="button" id="inline-shuffle-btn" class="player-icon-btn" aria-label="Modo aleatorio" title="Modo aleatorio">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 3 21 3 21 8"></polyline>
+                <line x1="4" y1="20" x2="21" y2="3"></line>
+                <polyline points="21 16 21 21 16 21"></polyline>
+                <line x1="15" y1="15" x2="21" y2="21"></line>
+                <line x1="4" y1="4" x2="9" y2="9"></line>
+              </svg>
+            </button>
+
+            <button type="button" id="inline-prev-btn" class="player-icon-btn player-skip-btn" aria-label="Reiniciar o retroceder canción" title="Reiniciar / Retroceder">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M6 5h2v14H6V5zm3.5 7l8.5 6V6l-8.5 6z"/>
+              </svg>
+            </button>
+
+            <button type="button" id="inline-play-btn" class="player-main-play-btn" aria-label="Reproducir o pausar nuestra canción">
+              <svg id="inline-icon-play" class="play-svg-icon" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 5.14v13.72L19 12 8 5.14z"/>
+              </svg>
+              <svg id="inline-icon-pause" class="pause-svg-icon hidden" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+              </svg>
+            </button>
+
+            <button type="button" id="inline-next-btn" class="player-icon-btn player-skip-btn" aria-label="Adelantar canción" title="Adelantar 10 segundos">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/>
+              </svg>
+            </button>
+
+            <button type="button" id="inline-repeat-btn" class="player-icon-btn active" aria-label="Repetir canción continuamente" title="Repetir canción">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="17 1 21 5 17 9"></polyline>
+                <path d="M3 11V9a4 4 0 0 1 4-4h14"></path>
+                <polyline points="7 23 3 19 7 15"></polyline>
+                <path d="M21 13v2a4 4 0 0 1-4 4H3"></path>
+              </svg>
+            </button>
+          </div>
+
+          <div class="player-celebrate-footer">
+            <p class="celebrate-together-heading">Celebremos juntos</p>
+            <span class="celebrate-script-flourish">Nuestra historia de amor</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="bienvenida" class="section-padding bg-ivory">
+      <div class="container-editorial">
+        
+        <div class="editorial-intro-grid">
+          <div class="editorial-photo-column scroll-reveal">
+            <div class="arch-frame-wrapper">
+              <div class="arch-gold-offset"></div>
+              <figure class="arch-image-container">
+                <img src="assets/portada.jpg" alt="Leo e Inés Retrato Principal" class="editorial-portrait">
+              </figure>
+              <span class="floating-script-caption">Para siempre</span>
+            </div>
+          </div>
+
+          <div class="editorial-text-column scroll-reveal">
+            <span class="section-index">01 — BIENVENIDA</span>
+            <blockquote class="editorial-lead-quote">
+              “Con la gracia de Dios y acompañados de nuestros seres queridos, comenzamos una nueva historia juntos.”
+            </blockquote>
+            <div class="ornamental-divider">
+              <span class="diamond-dot"></span>
+            </div>
+            <p class="script-signature-medium">Leo &amp; Inés</p>
+          </div>
+        </div>
+
+        <div class="family-honor-card scroll-reveal">
+          <div class="card-corner corner-tl"></div>
+          <div class="card-corner corner-tr"></div>
+          <div class="card-corner corner-bl"></div>
+          <div class="card-corner corner-br"></div>
+
+          <p class="editorial-eyebrow-dark">CON LA BENDICIÓN DE NUESTROS PADRES</p>
+
+          <div class="parents-editorial-grid">
+            <div class="family-group">
+              <h3 class="family-role-title">PADRES DEL NOVIO</h3>
+              <p class="family-member-name">Gabriel Vega</p>
+              <p class="family-member-name">Nora Solís</p>
+            </div>
+
+            <div class="family-vertical-divider" aria-hidden="true"></div>
+
+            <div class="family-group">
+              <h3 class="family-role-title">PADRES DE LA NOVIA</h3>
+              <p class="family-member-name">Andrés Luna</p>
+              <p class="family-member-name">Julia Prado</p>
+            </div>
+          </div>
+
+          <div class="godparents-editorial-block">
+            <div class="champagne-hairline-center"></div>
+            <h3 class="family-role-title">PADRINOS DE VELACIÓN</h3>
+            <p class="family-member-name">Héctor Sierra</p>
+            <p class="family-member-name">Elisa Mar</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="historia" class="section-padding bg-champagne overflow-hidden">
+      <div class="container-editorial">
+        
+        <div class="story-editorial-layout">
+          <div class="story-text-box scroll-reveal">
+            <span class="section-index">02 — NUESTRA HISTORIA</span>
+            <h2 class="editorial-serif-heading">
+              De un encuentro inesperado <span class="italic-accent">a un para siempre...</span>
+            </h2>
+            <p class="story-quote-body">
+              “Porque todo comenzó con un ¿puedo ser tu novio? y ahora nos espera un sí, acepto para toda la vida”.
+            </p>
+            <div class="story-signature-row">
+              <span class="micro-eyebrow-dark">CON AMOR</span>
+              <span class="script-signature-small">Leo &amp; Inés</span>
+            </div>
+          </div>
+
+          <div class="story-collage-box scroll-reveal">
+            <figure class="collage-primary-frame">
+              <img src="assets/paseo.jpg" alt="Leo e Inés - Nuestra Historia 1">
+            </figure>
+            <figure class="collage-secondary-frame">
+              <img src="assets/velo.jpg" alt="Leo e Inés - Nuestra Historia 2">
+            </figure>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="countdown-editorial-section bg-taupe-dark">
+      <div class="container-narrow text-center scroll-reveal">
+        <span class="editorial-eyebrow-light">EL GRAN DÍA SE ACERCA</span>
+        <h2 class="script-heading-gold">¡Comienza la cuenta regresiva!</h2>
+        <p class="countdown-date-sub">SÁBADO 16 DE OCTUBRE DE 2027 • 5:00 PM</p>
+
+        <div class="countdown-luxury-grid" id="countdown-timer" role="timer" aria-live="polite">
+          <div class="cd-cell">
+            <span id="cd-days" class="cd-number">000</span>
+            <span class="cd-label">DÍAS</span>
+          </div>
+          <div class="cd-divider"></div>
+          <div class="cd-cell">
+            <span id="cd-hours" class="cd-number">00</span>
+            <span class="cd-label">HORAS</span>
+          </div>
+          <div class="cd-divider"></div>
+          <div class="cd-cell">
+            <span id="cd-minutes" class="cd-number">00</span>
+            <span class="cd-label">MINUTOS</span>
+          </div>
+          <div class="cd-divider"></div>
+          <div class="cd-cell">
+            <span id="cd-seconds" class="cd-number">00</span>
+            <span class="cd-label">SEGUNDOS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ubicaciones" class="section-padding bg-ivory">
+      <div class="container-editorial">
+        
+        <div class="section-header-center scroll-reveal">
+          <span class="section-index">03 — DÓNDE Y CUÁNDO</span>
+          <h2 class="editorial-serif-heading">Fecha y Ubicación</h2>
+          <p class="script-subheading-taupe">Acompáñanos en nuestra boda</p>
+
+          <div class="architectural-sketch">
+            <svg viewBox="0 0 280 110" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <line x1="20" y1="98" x2="260" y2="98" stroke="currentColor" stroke-width="1"/>
+              <rect x="75" y="42" width="130" height="56" stroke="currentColor" stroke-width="1"/>
+              <polygon points="65,42 140,12 215,42" stroke="currentColor" stroke-width="1" fill="none"/>
+              <line x1="140" y1="2" x2="140" y2="12" stroke="currentColor" stroke-width="1"/>
+              <line x1="136" y1="6" x2="144" y2="6" stroke="currentColor" stroke-width="1"/>
+              <rect x="126" y="65" width="28" height="33" rx="14" stroke="currentColor" stroke-width="1"/>
+              <circle cx="140" cy="50" r="6" stroke="currentColor" stroke-width="0.9"/>
+              <rect x="90" y="54" width="16" height="20" rx="8" stroke="currentColor" stroke-width="0.9"/>
+              <rect x="174" y="54" width="16" height="20" rx="8" stroke="currentColor" stroke-width="0.9"/>
+              <path d="M46 98 C42 74, 50 50, 46 32 C42 50, 50 74, 46 98 Z" stroke="currentColor" stroke-width="0.9"/>
+              <path d="M234 98 C230 74, 238 50, 234 32 C230 50, 238 74, 234 98 Z" stroke="currentColor" stroke-width="0.9"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="venues-editorial-showcase">
+          <article class="venue-editorial-arch scroll-reveal">
+            <div class="venue-arch-inner">
+              <span class="venue-roman-num">I</span>
+              <span class="venue-category">CEREMONIA RELIGIOSA</span>
+              <h3 class="venue-title">Capilla del Alba</h3>
+              
+              <div class="venue-time-pill">5:00 PM</div>
+              
+              <p class="venue-address">
+                Sede de muestra · Mapa de referencia:<br>
+                Plaza de la Constitución, CDMX.
+              </p>
+
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Plaza+de+la+Constituci%C3%B3n%2C+Ciudad+de+M%C3%A9xico" target="_blank" rel="noopener noreferrer" class="luxury-btn-outline">
+                <span>VER MAPA DE EJEMPLO</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M7 17L17 7M17 7H8M17 7V16"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="venue-editorial-arch scroll-reveal">
+            <div class="venue-arch-inner">
+              <span class="venue-roman-num">II</span>
+              <span class="venue-category">RECEPCIÓN</span>
+              <h3 class="venue-title">Jardín de los Olivos</h3>
+              
+              <div class="venue-time-pill">6:30 PM</div>
+              
+              <p class="venue-address">
+                Sede de muestra · Mapa de referencia:<br>
+                <span>Alameda Central, CDMX.</span>
+              </p>
+
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Alameda+Central%2C+Ciudad+de+M%C3%A9xico" target="_blank" rel="noopener noreferrer" class="luxury-btn-outline">
+                <span>VER MAPA DE EJEMPLO</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M7 17L17 7M17 7H8M17 7V16"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="itinerario" class="section-padding bg-champagne">
+      <div class="container-narrow">
+        
+        <div class="section-header-center scroll-reveal">
+          <span class="section-index">04 — PROGRAMA DEL EVENTO</span>
+          <h2 class="editorial-serif-heading">Nuestro Itinerario</h2>
+          <p class="script-subheading-taupe">Cada instante planeado con amor</p>
+        </div>
+
+        <div class="editorial-timeline">
+          <div class="timeline-center-line" aria-hidden="true"></div>
+
+          <div class="timeline-node scroll-reveal">
+            <div class="timeline-time-col">
+              <span class="tl-hour">5:00 PM</span>
+            </div>
+            <div class="timeline-marker">
+              <span class="marker-dot"></span>
+            </div>
+            <div class="timeline-detail-col">
+              <div class="tl-icon-wrap">
+                <svg viewBox="0 0 80 60" fill="none" aria-hidden="true">
+                  <circle cx="34" cy="34" r="12" stroke="currentColor" stroke-width="1.2"/>
+                  <circle cx="46" cy="34" r="12" stroke="currentColor" stroke-width="1.2"/>
+                  <polygon points="46,16 50,21 46,24 42,21" stroke="currentColor" stroke-width="1.1"/>
+                </svg>
+              </div>
+              <h3 class="tl-event-title">MISA</h3>
+              <p class="tl-event-sub">Capilla del Alba</p>
+            </div>
+          </div>
+
+          <div class="timeline-node scroll-reveal">
+            <div class="timeline-time-col">
+              <span class="tl-hour">6:30 PM</span>
+            </div>
+            <div class="timeline-marker">
+              <span class="marker-dot"></span>
+            </div>
+            <div class="timeline-detail-col">
+              <div class="tl-icon-wrap">
+                <svg viewBox="0 0 80 60" fill="none" aria-hidden="true">
+                  <path d="M32 16 H48 L44 26 H36 Z" stroke="currentColor" stroke-width="1.1"/>
+                  <line x1="40" y1="26" x2="40" y2="33" stroke="currentColor" stroke-width="1.1"/>
+                  <path d="M22 33 H38 L34 43 H26 Z" stroke="currentColor" stroke-width="1.1"/>
+                  <path d="M42 33 H58 L54 43 H46 Z" stroke="currentColor" stroke-width="1.1"/>
+                  <line x1="30" y1="43" x2="30" y2="50" stroke="currentColor" stroke-width="1.1"/>
+                  <line x1="50" y1="43" x2="50" y2="50" stroke="currentColor" stroke-width="1.1"/>
+                </svg>
+              </div>
+              <h3 class="tl-event-title">RECEPCIÓN</h3>
+              <p class="tl-event-sub">Jardín de los Olivos</p>
+            </div>
+          </div>
+
+          <div class="timeline-node scroll-reveal">
+            <div class="timeline-time-col">
+              <span class="tl-hour">7:00 PM</span>
+            </div>
+            <div class="timeline-marker">
+              <span class="marker-dot"></span>
+            </div>
+            <div class="timeline-detail-col">
+              <div class="tl-icon-wrap">
+                <svg viewBox="0 0 80 60" fill="none" aria-hidden="true">
+                  <path d="M40 46 C28 36, 22 27, 29 20 C34 15, 40 21, 40 26 C40 21, 46 15, 51 20 C58 27, 52 36, 40 46 Z" stroke="currentColor" stroke-width="1.2"/>
+                  <line x1="40" y1="8" x2="40" y2="13" stroke="currentColor" stroke-width="1.1"/>
+                  <line x1="20" y1="16" x2="24" y2="20" stroke="currentColor" stroke-width="1.1"/>
+                  <line x1="60" y1="16" x2="56" y2="20" stroke="currentColor" stroke-width="1.1"/>
+                </svg>
+              </div>
+              <h3 class="tl-event-title">ENTRADA DE NOVIOS</h3>
+              <p class="tl-event-sub">Bienvenida oficial de los esposos</p>
+            </div>
+          </div>
+
+          <div class="timeline-node scroll-reveal">
+            <div class="timeline-time-col">
+              <span class="tl-hour">7:30 PM</span>
+            </div>
+            <div class="timeline-marker">
+              <span class="marker-dot"></span>
+            </div>
+            <div class="timeline-detail-col">
+              <div class="tl-icon-wrap">
+                <svg viewBox="0 0 80 60" fill="none" aria-hidden="true">
+                  <circle cx="40" cy="35" r="12" stroke="currentColor" stroke-width="1.2"/>
+                  <circle cx="40" cy="35" r="8" stroke="currentColor" stroke-width="0.9"/>
+                  <line x1="22" y1="23" x2="22" y2="47" stroke="currentColor" stroke-width="1.1"/>
+                  <line x1="58" y1="23" x2="58" y2="47" stroke="currentColor" stroke-width="1.1"/>
+                </svg>
+              </div>
+              <h3 class="tl-event-title">CENA</h3>
+              <p class="tl-event-sub">Banquete de celebración</p>
+            </div>
+          </div>
+
+          <div class="timeline-node scroll-reveal">
+            <div class="timeline-time-col">
+              <span class="tl-hour">8:30 PM</span>
+            </div>
+            <div class="timeline-marker">
+              <span class="marker-dot"></span>
+            </div>
+            <div class="timeline-detail-col">
+              <div class="tl-icon-wrap">
+                <svg viewBox="0 0 80 60" fill="none" aria-hidden="true">
+                  <circle cx="30" cy="40" r="5" stroke="currentColor" stroke-width="1.2"/>
+                  <circle cx="48" cy="36" r="5" stroke="currentColor" stroke-width="1.2"/>
+                  <path d="M35 40 V18 L53 14 V36" stroke="currentColor" stroke-width="1.2"/>
+                  <line x1="35" y1="23" x2="53" y2="19" stroke="currentColor" stroke-width="1.1"/>
+                </svg>
+              </div>
+              <h3 class="tl-event-title">VALS</h3>
+              <p class="tl-event-sub">Nuestro primer baile como esposos</p>
+            </div>
+          </div>
+
+          <div class="timeline-node scroll-reveal">
+            <div class="timeline-time-col">
+              <span class="tl-hour">1:00 AM</span>
+            </div>
+            <div class="timeline-marker">
+              <span class="marker-dot"></span>
+            </div>
+            <div class="timeline-detail-col">
+              <div class="tl-icon-wrap">
+                <svg viewBox="0 0 80 60" fill="none" aria-hidden="true">
+                  <line x1="40" y1="14" x2="40" y2="46" stroke="currentColor" stroke-width="1.1"/>
+                  <line x1="24" y1="30" x2="56" y2="30" stroke="currentColor" stroke-width="1.1"/>
+                  <line x1="28" y1="18" x2="52" y2="42" stroke="currentColor" stroke-width="1.1"/>
+                  <line x1="52" y1="18" x2="28" y2="42" stroke="currentColor" stroke-width="1.1"/>
+                </svg>
+              </div>
+              <h3 class="tl-event-title">FIN DEL EVENTO</h3>
+              <p class="tl-event-sub">Agradecemos su compañía</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="vestimenta" class="section-padding bg-ivory">
+      <div class="container-narrow text-center scroll-reveal">
+        <span class="section-index">05 — ETIQUETA Y ESTILO</span>
+        <h2 class="editorial-serif-heading">Código de Vestimenta</h2>
+        <p class="script-subheading-taupe">Tu presencia es nuestro mejor regalo</p>
+
+        <p class="dresscode-editorial-copy">
+          Queremos que te veas hermos@ y que vengas como te sientas más cómodo(a), no hay reglas de vestimenta. Solo te pedimos evitar los colores blanco, crema, beige y rosa pastel, ya que son reservados para los novios y sus damas.
+        </p>
+
+        <div class="atelier-swatches-wrapper">
+          <div class="swatch-group">
+            <span class="swatch-group-label">RESERVADOS PARA LOS NOVIOS</span>
+            <div class="swatch-row">
+              <div class="swatch-item">
+                <span class="swatch-circle swatch-white" title="Blanco"></span>
+                <span class="swatch-name">Blanco</span>
+              </div>
+              <div class="swatch-item">
+                <span class="swatch-circle swatch-cream" title="Crema"></span>
+                <span class="swatch-name">Crema</span>
+              </div>
+              <div class="swatch-item">
+                <span class="swatch-circle swatch-beige" title="Beige"></span>
+                <span class="swatch-name">Beige</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="swatch-vertical-sep" aria-hidden="true"></div>
+
+          <div class="swatch-group">
+            <span class="swatch-group-label">RESERVADO PARA LAS DAMAS</span>
+            <div class="swatch-row">
+              <div class="swatch-item">
+                <span class="swatch-circle swatch-pastel-pink" title="Rosa Pastel"></span>
+                <span class="swatch-name">Rosa Pastel</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" class="section-padding bg-sand">
+      <div class="container-editorial scroll-reveal">
+        
+        <div class="gallery-header-row">
+          <div>
+            <span class="section-index">06 — GALERÍA DE RECUERDOS</span>
+            <h2 class="editorial-serif-heading">Nuestros Momentos</h2>
+          </div>
+          <div class="carousel-counter-box">
+            <span id="carousel-current-index">01</span>
+            <span class="counter-slash">/</span>
+            <span>04</span>
+          </div>
+        </div>
+
+        <div class="editorial-carousel" id="photo-carousel" aria-roledescription="carousel" aria-label="Galería fotográfica de Leo e Inés">
+          <div class="carousel-viewport" id="carousel-viewport">
+            <div class="carousel-track" id="carousel-track">
+              
+              <figure class="carousel-slide active-slide" data-index="0">
+                <div class="editorial-photo-mat">
+                  <img src="assets/anillos.jpg" alt="Leo e Inés - Momento 1" class="zoomable-img">
+                </div>
+                <figcaption class="slide-caption">I — Complicidad</figcaption>
+              </figure>
+
+              <figure class="carousel-slide" data-index="1">
+                <div class="editorial-photo-mat">
+                  <img src="assets/flores.jpg" alt="Leo e Inés - Momento 2" class="zoomable-img">
+                </div>
+                <figcaption class="slide-caption">II — Promesa</figcaption>
+              </figure>
+
+              <figure class="carousel-slide" data-index="2">
+                <div class="editorial-photo-mat">
+                  <img src="assets/mesa.jpg" alt="Leo e Inés - Momento 3" class="zoomable-img">
+                </div>
+                <figcaption class="slide-caption">III — Eternidad</figcaption>
+              </figure>
+
+              <figure class="carousel-slide" data-index="3">
+                <div class="editorial-photo-mat">
+                  <img src="assets/manos.jpg" alt="Leo e Inés - Momento 4" class="zoomable-img">
+                </div>
+                <figcaption class="slide-caption">IV — Nuestro Destino</figcaption>
+              </figure>
+
+            </div>
+          </div>
+
+          <div class="carousel-luxury-controls">
+            <button type="button" class="carousel-nav-btn" id="carousel-prev" aria-label="Fotografía anterior">
+              <span>&larr; ANTERIOR</span>
+            </button>
+
+            <div class="carousel-dots" id="carousel-dots">
+              <button type="button" class="carousel-dot active" data-slide="0" aria-label="Ir a foto 1"></button>
+              <button type="button" class="carousel-dot" data-slide="1" aria-label="Ir a foto 2"></button>
+              <button type="button" class="carousel-dot" data-slide="2" aria-label="Ir a foto 3"></button>
+              <button type="button" class="carousel-dot" data-slide="3" aria-label="Ir a foto 4"></button>
+            </div>
+
+            <button type="button" class="carousel-nav-btn" id="carousel-next" aria-label="Fotografía siguiente">
+              <span>SIGUIENTE &rarr;</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="confirmacion" class="section-padding bg-ivory">
+      <div class="container-narrow scroll-reveal">
+        
+        <div class="rsvp-stationery-card">
+          <div class="rsvp-inner-border">
+            
+            <div class="cherub-illustration">
+              <svg viewBox="0 0 180 90" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M90 65 C75 48, 62 35, 72 24 C80 16, 90 25, 90 32 C90 25, 100 16, 108 24 C118 35, 105 48, 90 65 Z" stroke="currentColor" stroke-width="1.1"/>
+                <circle cx="48" cy="36" r="9" stroke="currentColor" stroke-width="1"/>
+                <path d="M38 45 C22 38, 18 22, 34 26 C28 32, 32 40, 42 43" stroke="currentColor" stroke-width="1"/>
+                <path d="M45 45 C42 58, 55 62, 68 52" stroke="currentColor" stroke-width="1"/>
+                <circle cx="132" cy="36" r="9" stroke="currentColor" stroke-width="1"/>
+                <path d="M142 45 C158 38, 162 22, 146 26 C152 32, 148 40, 138 43" stroke="currentColor" stroke-width="1"/>
+                <path d="M135 45 C138 58, 125 62, 112 52" stroke="currentColor" stroke-width="1"/>
+              </svg>
+            </div>
+
+            <span class="section-index">07 — R. S. V. P.</span>
+            <h2 class="editorial-serif-heading">Confirmación</h2>
+            <p class="rsvp-intro-text">
+              Será un honor contar con tu presencia en el día más importante de nuestras vidas. En esta demo, elige a uno de los novios para ver tu mensaje de WhatsApp.
+            </p>
+
+            <form id="rsvp-form" class="luxury-rsvp-form">
+              <div class="luxury-field-group">
+                <label for="guest-name" class="luxury-label">NOMBRE COMPLETO O FAMILIA</label>
+                <input type="text" id="guest-name" name="guestName" required autocomplete="name" placeholder="Escribe tu nombre aquí" class="luxury-input">
+              </div>
+
+              <div class="luxury-field-group">
+                <label class="luxury-label">¿NOS ACOMPAÑARÁS A CELEBRAR?</label>
+                <input type="hidden" id="attendance-choice" name="attendance" value="Sí, asistiré con mucha alegría">
+                <div class="attendance-buttons">
+                  <button type="button" class="choice-btn selected" data-value="Sí, asistiré con mucha alegría">
+                    Sí, asistiré con mucha alegría
+                  </button>
+                  <button type="button" class="choice-btn" data-value="Lo siento, no podré asistir">
+                    Lo siento, no podré asistir
+                  </button>
+                </div>
+              </div>
+
+              <div id="guest-count-group" class="luxury-field-group">
+                <label for="guest-count" class="luxury-label">¿CUÁNTAS PERSONAS ASISTIRÁN?</label>
+                <div class="luxury-select-wrapper">
+                  <select id="guest-count" name="guestCount" class="luxury-input luxury-select" required>
+                    <option value="1 persona">1 persona</option>
+                    <option value="2 personas" selected>2 personas</option>
+                    <option value="3 personas">3 personas</option>
+                    <option value="4 personas">4 personas</option>
+                    <option value="5 personas">5 personas</option>
+                    <option value="6 personas">6 personas</option>
+                    <option value="7 personas">7 personas</option>
+                    <option value="8 personas">8 personas</option>
+                    <option value="9 personas">9 personas</option>
+                    <option value="10 personas">10 personas</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="luxury-field-group">
+                <label for="guest-message" class="luxury-label">MENSAJE PARA LOS NOVIOS (OPCIONAL)</label>
+                <input type="text" id="guest-message" name="guestMessage" placeholder="Déjanos tus buenos deseos..." class="luxury-input">
+              </div>
+
+              <div class="rsvp-dual-actions">
+                <span class="rsvp-choose-label">PREPARAR MENSAJE DE WHATSAPP PARA</span>
+                <div class="rsvp-buttons-grid">
+                  <button type="submit" class="submit-rsvp-btn" data-recipient="bride">
+                    <span>CONFIRMAR CON INÉS (NOVIA)</span>
+                  </button>
+                  <button type="submit" class="submit-rsvp-btn submit-rsvp-btn-groom" data-recipient="groom">
+                    <span>CONFIRMAR CON LEO (NOVIO)</span>
+                  </button>
+                </div>
+              </div>
+
+              <p id="rsvp-feedback" class="rsvp-feedback hidden"></p>
+            </form>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <footer class="editorial-footer bg-taupe-dark">
+      <div class="container-narrow text-center scroll-reveal">
+        <div class="footer-oval-portrait">
+          <img src="assets/velo.jpg" alt="Leo e Inés Despedida">
+        </div>
+
+        <div class="footer-monogram-seal">L<span>&amp;</span>I</div>
+        <p class="editorial-eyebrow-light">GRACIAS POR FORMAR PARTE DE NUESTRA HISTORIA</p>
+        <div class="script-signature-gold">Leo &amp; Inés</div>
+        <p class="footer-date-stamp">16 • OCTUBRE • 2027 — CIUDAD DE MÉXICO</p>
+      </div>
+    </footer>
+
+  </main>
+
+  <div id="lightbox-modal" class="lightbox-modal hidden" role="dialog" aria-modal="true" aria-label="Vista ampliada de fotografía">
+    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Cerrar imagen">&times;</button>
+    <img id="lightbox-img" alt="Fotografía ampliada de Leo e Inés" class="lightbox-img">
+  </div>
+
+  <script src="script.js"></script>
+  <dialog class="vista-mensaje" id="vistaMensaje" aria-labelledby="tituloMensaje">
+    <h2 id="tituloMensaje">Tu mensaje de prueba</h2>
+    <p id="textoMensaje" class="texto-mensaje"></p>
+    <p class="ayuda-mensaje">Si deseas probar el envío, puedes elegir tu propio chat en WhatsApp.</p>
+    <div class="acciones-mensaje">
+      <a id="compartirMensaje" target="_blank" rel="noopener noreferrer">Elegir un chat en WhatsApp</a>
+      <button id="cerrarMensaje" type="button" autofocus>Cerrar</button>
+    </div>
+  </dialog>
+</body>
+</html>

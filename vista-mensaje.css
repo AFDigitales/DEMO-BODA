@@ -1,0 +1,17 @@
+.vista-mensaje {
+  position: fixed; inset: 0; margin: auto; width: min(460px, calc(100% - 32px)); max-height: 85dvh;
+  padding: 26px; border: 1px solid #ddd1c3; border-radius: 18px;
+  color: #312c2a; background: #fffcf7; box-shadow: 0 18px 65px #21162b45;
+  text-align: left; font: 400 1rem/1.55 system-ui, sans-serif; letter-spacing: normal;
+}
+.vista-mensaje::backdrop { background: rgb(16 12 20 / 60%); }
+.vista-mensaje h2 { margin: 0 0 12px; color: inherit; font: 600 1.35rem/1.2 system-ui, sans-serif; }
+.vista-mensaje .texto-mensaje { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.vista-mensaje .ayuda-mensaje { color: #615955; font: inherit; font-size: .88rem; margin: 18px 0 12px; }
+.vista-mensaje .acciones-mensaje { display: flex; gap: 10px; align-items: center; justify-content: flex-start; flex-wrap: wrap; }
+.vista-mensaje .acciones-mensaje a, .vista-mensaje .acciones-mensaje button {
+  width: auto; max-width: 100%; margin: 0; padding: 10px 16px; border: 1px solid #cec2b9;
+  font: 600 .9rem/1.4 system-ui, sans-serif; letter-spacing: normal; text-transform: none;
+  border-radius: 999px; background: transparent; color: inherit; cursor: pointer; text-decoration: none;
+}
+.vista-mensaje .acciones-mensaje a { background: #285140; border-color: #285140; color: #fff; }
